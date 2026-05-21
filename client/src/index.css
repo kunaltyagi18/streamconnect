@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body{
+    background-color: black;
+    color: #fff;
+}
+
+h1{
+   
+    text-decoration: underline;
+    font-size: 70px;
+    font-weight: 600;
+    color: #fff;
+}
